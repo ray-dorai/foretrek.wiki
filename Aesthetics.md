@@ -1,0 +1,6 @@
+Color scheme:
+#F2B705 
+#04BF9D
+#03A696
+#037F8C
+#A64456
